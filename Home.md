@@ -1,57 +1,28 @@
-# MVP
+# FPS
 
-- 5 weapons types:
-  - assault rifle,
-  - pistol,
-  - sniper,
-  - shotgun,
-  - smg;
-- 2 different maps
-  - labyrinth;
-  - generic;
-- Player movement:
-  - Walk 8 directions,
-  - Run,
-  - Jump;
-- UI:
-  - Player Bullets;
-- Game Modes:
-  - Training Grounds;
-- Bots:
-  - Stationery,
-  - Basic movement (back and forth);
+https://github.com/Mangito/FPS
+
+## Summary
+
+FPS is an open source game made with Godot game engine, build by 2 indie noob developers in the free time, with the objective to learn how to make game, and having fun.
+
+(The game is still in development, but if you want to help/play, you are welcome.)
+
+## Main Technical Team
+
+- [Flávio Silva](https://github.com/201flaviosilva) - Developer;
+- [Gabriel Sousa](https://github.com/Gabriel-Sous-a) - Developer;
 
 
-# Nice to Have V2
+## Technologies
 
-- Bots:
-  - Path finding (around map);
-  - Aiming and shooting;
-- Game Modes:
-  - Free for all;
-  - Training Grounds:
-    - Timer,
-    - Score;
-- UI:
-  - Player Health;
+| Category       | Tools                 |
+| -------------- | --------------------- |
+| Game Engine/LP | Godot/GDScript        |
+| VCS            | Git/GitHub            |
+| Utils          | Godot Version Manager |
 
-# Nice to Have V3
+## Platforms
 
-- Game Modes:
-  - Team deathmatch (PvE);
-  - Training Grounds:
-    - Rank;
-- UI:
-  - Player UI;
-
-
-# Nice to Have future
-
-- New weapons types:
-  - Lmg;
-  - Throwable:
-    - Frag;
-    - Flash;
-- Game Modes:
-  - PVP to all game modes;
-- Weapon skins;
+- PC (Windows, MacOS, Linux);
+- Web;
